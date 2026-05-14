@@ -3,6 +3,10 @@ const express = require("express");
 const app = express();
 const port = 5000;
 
+app.use("/", express.static(path.join(__dirname, "public-1.0"), {
+  index: "pb__index-1.0.html"
+}));
+
 app.use("/en", express.static(path.join(__dirname, "public-1.0"), {
   index: "pb__index-1.0.html"
 }));
