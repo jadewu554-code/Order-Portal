@@ -113,4 +113,37 @@ transform: translateX(-25px)
 }
 
 
+@media screen and (min-height: 900px){
+.main__1-4__inner-div-1-0{
+  bottom: 10px;
+  width: 400px;
+}
+
+.main__p-1-2{
+  line-break: none;
+  width: 100%;
+  line-break:normal;
+  font-size: 0.7em;
+  margin: 1.5vh 1vw 0vh 0vw;;
+}
+
+
+
+}
+
+@media screen and (min-height: 1200px){
+.main__1-4__inner-div-1-0{
+  bottom: -10px;
+  width: 400px;
+}
+
+.main__btn-img-1-2{
+margin: 0.3vh 0vw 0vh 0.6vw;
+width: 23.9%;
+height: 23.9%;
+cursor: pointer;
+}
+}
+
+
 /* // 1.0.1 // */

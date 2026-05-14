@@ -6,7 +6,7 @@
  window.addEventListener("DOMContentLoaded", () => {
   const isSeen = localStorage.getItem("modalShown")
   
-  if(!isSeen) {
+  if(isSeen) {
     modalElement.classList.remove("off")
     modalMozaic.classList.remove("off")
     localStorage.setItem("modalShown", "true")
