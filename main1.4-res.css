@@ -113,7 +113,7 @@ transform: translateX(-25px)
 }
 
 
-@media screen and (min-height: 900px){
+@media screen and (min-height: 800px){
 .main__1-4__inner-div-1-0{
   bottom: 10px;
   width: 400px;
