@@ -1,0 +1,20 @@
+{
+  "name": "order-portal",
+  "version": "1.0.4",
+  "description": "New Order's Specialized question portal for X-Ray",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete'",
+    "deploy": "vercel deploy"
+  },
+  "keywords": [
+    "question",
+    "portal"
+  ],
+  "author": "New Order",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
